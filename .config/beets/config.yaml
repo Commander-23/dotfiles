@@ -23,7 +23,7 @@ paths:
     comp: Compilations/$album%aunique{}/$track $title
 
 
-plugins: convert discogs musicbrainz bandcamp
+plugins: convert discogs musicbrainz bpm #bandcamp
 
 convert:
   # main set converted music destinantion directory

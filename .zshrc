@@ -135,6 +135,7 @@ zinit snippet OMZP::command-not-found
 
 # Load completions
 autoload -Uz compinit && compinit
+#eval "$(beet completion)"
 
 zinit cdreplay -q
 
