@@ -1,0 +1,44 @@
+[ContentDisplay]
+DirectorySizeMode=ContentSize
+
+[DetailsMode]
+IconSize=22
+PreviewSize=16
+RightPadding=0
+
+[ExtractDialog]
+2 screens: Height=480
+2 screens: Width=961
+2 screens: Window-Maximized=true
+DirHistory[$e]=$HOME/Downloads/,$HOME/.local/share/grayjay-web/
+
+[FileDialogSize]
+2 screens: Height=584
+2 screens: Width=770
+
+[General]
+CloseActiveSplitView=false
+DoubleClickViewAction=open_terminal
+EditableUrl=true
+FilterBar=true
+LockPanels=false
+ShowZoomSlider=true
+SortingChoice=CaseSensitiveSorting
+Version=202
+ViewPropsTimestamp=2025,7,22,2,25,50.245
+
+[IconsMode]
+PreviewSize=192
+
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
+
+[Notification Messages]
+ConfirmRenameFileType=false
+
+[PreviewSettings]
+Plugins=appimagethumbnail,audiothumbnail,comicbookthumbnail,cursorthumbnail,djvuthumbnail,ebookthumbnail,exrthumbnail,directorythumbnail,fontthumbnail,FreeCAD,heif,imagethumbnail,jpegthumbnail,kraorathumbnail,windowsexethumbnail,windowsimagethumbnail,opendocumentthumbnail,svgthumbnail
+
+[UiSettings]
+ColorScheme=KvantumAlt
