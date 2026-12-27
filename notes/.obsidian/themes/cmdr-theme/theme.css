@@ -21,12 +21,12 @@ body {
   --graph-line: var(--color-base-40, var(--background-modifier-border-focus));
 
   /* Font sizes */
-  --header-size1: 2.50em;
-  --header-size2: 2.00em;
-  --header-size3: 1.75em;
-  --header-size4: 1.25em;
-  --header-size5: 1.10em;
-  --header-size6: 1.00em;
+  --header-size1: 2.00em;
+  --header-size2: 1.80em;
+  --header-size3: 1.60em;
+  --header-size4: 1.40em;
+  --header-size5: 1.20em;
+  --header-size6: 1.10em;
   
   --h1-size: var(--header-size1);
   --h2-size: var(--header-size2);

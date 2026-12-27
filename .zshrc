@@ -17,7 +17,6 @@ fi
 # source/load zinit
 source "${ZINIT_HOME}/zinit.zsh"
 
-
 #######################################################
 # EXPORTS
 #######################################################
@@ -26,8 +25,7 @@ source "${ZINIT_HOME}/zinit.zsh"
 if [[ $iatest -gt 0 ]]; then bind "set bell-style visible"; fi
 
 # Node version manager script's
-source /usr/share/nvm/init-nvm.sh
-
+#source /usr/share/nvm/init-nvm.sh
 
 # set up XDG folders
 export XDG_DATA_HOME="$HOME/.local/share"
@@ -57,7 +55,9 @@ setopt hist_find_no_dups
 
 alias cmdr="$LINUXTOOLBOXDIR/cmdr.sh"
 alias check-repo-status="${LINUXTOOLBOXDIR}/check_repo_status.sh"
-alias grayjay="~/runs/Grayjay >> /dev/null &"
+#alias grayjay='(cd ~/.local/share/grayjay-web/Grayjay.Desktop-linux-x64-v17 && ./Grayjay >> /dev/null) & disown'
+alias wav-to-flac="$LINUXTOOLBOXDIR/audiohelper/convertwav_to_flac.sh"
+alias get_idf='source /home/cmdr/documents/electronics/esp-101/esp-idf/export.sh'
 
 if (( $+commands[apt-get] )); then
   alias apt-get='sudo apt-get'
@@ -65,7 +65,6 @@ elif (( $+commands[pacman] )); then
   alias yayf="yay -Slq | fzf --multi --preview 'yay -Sii {1}' --preview-window=down:75% | xargs -ro yay -S"
 
 fi
-
 
 # Directory 
 alias home='cd ~'
@@ -82,10 +81,8 @@ alias .....='cd ../../../..'
 
 # Alias's for multiple directory listing commands
 
-
-
 alias la='ls -Alh'                # show hidden files
-# alias lf="ls -l | egrep -v '^d'"  # files only
+alias lf="ls -l | egrep -v '^d'"  # files only
 # alias ldir="ls -l | egrep '^d'"   # directories only
 # alias lla='ls -Al'                # List and Hidden Files
 # alias las='ls -A'                 # Hidden Files
@@ -106,7 +103,6 @@ alias diskspace="du -S | sort -n -r |more"
 
 # Aliases
 alias ls='ls --color'
-
 
 #######################################################
 # Prompt & Plugins
@@ -139,13 +135,10 @@ autoload -Uz compinit && compinit
 
 zinit cdreplay -q
 
-
 # Keybindings
 bindkey -e
 bindkey '^p' history-search-backward
 bindkey '^n' history-search-forward
-
-
 
 # Completion styling
 zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
@@ -154,6 +147,21 @@ zstyle ':completion:*' menu no
 zstyle ':fzf-tab:complete:cd:*' fzf-preview 'ls --color $realpath'
 zstyle ':fzf-tab:complete:__zoxide_z:*' fzf-preview 'ls --color $realpath'
 
+# pip zsh completion start
+#compdef -P pip[0-9.]#
+__pip() {
+  compadd $( COMP_WORDS="$words[*]" \
+             COMP_CWORD=$((CURRENT-1)) \
+             PIP_AUTO_COMPLETE=1 $words[1] 2>/dev/null )
+}
+if [[ $zsh_eval_context[-1] == loadautofunc ]]; then
+  # autoload from fpath, call function directly
+  __pip "$@"
+else
+  # eval/source/. command, register function for later
+  compdef __pip -P 'pip[0-9.]#'
+fi
+# pip zsh completion end
 
 # Shell integrations
 eval "$(fzf --zsh)"
@@ -166,3 +174,5 @@ export SSH_AUTH_SOCK="${HOME}/.bitwarden-ssh-agent.sock"
 export NVM_DIR="$HOME/.config/nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac

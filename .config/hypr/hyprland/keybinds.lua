@@ -14,7 +14,7 @@ hl.bind(mainMod .. "mouse:273", hl.dsp.window.resize(), { mouse = true, descript
 
 
 for i = 1, 4 do
-    local arrowkey = { "Left", "Right", "Up", "Down" }
+    local arrowkey = { "h", "l", "k", "j" }
     local focusdir = { "left", "right", "up", "down" }
     hl.bind(mainMod .. arrowkey[i],
         hl.dsp.focus({ direction = focusdir[i] }),
@@ -50,7 +50,7 @@ hl.bind(mainMod .. "A", hl.dsp.exec_cmd(codeEditor))
 hl.bind(mainMod .. "S", hl.dsp.exec_cmd(textEditor))
 hl.bind(mainMod .. "D", hl.dsp.exec_cmd(volumeMixer))
 
-
+hl.bind(mainMod .. "ALT + O", hl.dsp.exec_cmd(colorpicker))
 
 
 -- # Example binds, see https://wiki.hypr.land/Configuring/Binds/ for more
@@ -58,8 +58,8 @@ hl.bind(mainMod .. "D", hl.dsp.exec_cmd(volumeMixer))
 hl.bind(mainMod .. "C", hl.dsp.window.close(), { description = "Window: Close" })
 hl.bind("SUPER + SHIFT + ALT + C", hl.dsp.exec_cmd("hyprctl kill"), { description = "Window: Forcefully zap a window" })
 
-hl.bind(mainMod .. "K", hl.dsp.layout("splitratio -0.1"), { repeating = true })
-hl.bind(mainMod .. "L", hl.dsp.layout("splitratio +0.1"), { repeating = true })
+hl.bind(mainMod .. "ALT + H", hl.dsp.layout("splitratio -0.1"), { repeating = true })
+hl.bind(mainMod .. "ALT + L", hl.dsp.layout("splitratio +0.1"), { repeating = true })
 
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
@@ -67,8 +67,8 @@ hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 
 
-hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ workspace = "e+1" }))
-hl.bind(mainMod .. " + mouse_up",   hl.dsp.focus({ workspace = "e-1" }))
+hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ workspace = "e-1" }))
+hl.bind(mainMod .. " + mouse_up",   hl.dsp.focus({ workspace = "e+1" }))
 
 
 hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+"), {description = ""})
