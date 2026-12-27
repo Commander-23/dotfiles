@@ -157,9 +157,9 @@ replaygain.preamp_with_rg 0.0000000
 replaygain.processing_flags 3
 replaygain.source_mode 1
 resume.paused 1
-resume.playlist 2
-resume.position 0.1857143
-resume.track 6
+resume.playlist -1
+resume.position -1.000000
+resume.track -1
 resume_always_paused 1
 searchwin.geometry.h 150
 searchwin.geometry.maximized 1

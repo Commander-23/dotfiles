@@ -1,0 +1,198 @@
+{
+  "layout_gtkui": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "settings": {
+                      "customBackgroundColor": "0.239 0.239 0.243 1.000",
+                      "customColor": "0.141 0.757 0.812 1.000",
+                      "fragmentDuration": "300",
+                      "renderMode": "mono",
+                      "scaleMode": "auto",
+                      "useCustomBackgroundColor": "1",
+                      "useCustomColor": "1"
+                    },
+                    "type": "scope"
+                  },
+                  {
+                    "legacy_params": "",
+                    "type": "quick_search"
+                  },
+                  {
+                    "settings": {
+                      "customBackgroundColor": "0.239 0.239 0.243 1.000",
+                      "customColor": "0.141 0.757 0.812 1.000",
+                      "fragmentDuration": "200",
+                      "renderMode": "mono",
+                      "scaleMode": "auto",
+                      "useCustomBackgroundColor": "1",
+                      "useCustomColor": "1"
+                    },
+                    "type": "scope"
+                  }
+                ],
+                "legacy_params": " expand=\"1 1 0\" fill=\"1 1 1\" homogeneous=1",
+                "type": "hbox"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "type": "medialibviewer"
+                      },
+                      {
+                        "settings": {
+                          "section": "metadata",
+                          "showheaders": "0"
+                        },
+                        "type": "selproperties"
+                      }
+                    ],
+                    "legacy_params": " locked=0 ratio=0.515181 pos=0 size2=0",
+                    "type": "vsplitter"
+                  },
+                  {
+                    "legacy_params": " hideheaders=0 width=740",
+                    "type": "tabbed_playlist"
+                  }
+                ],
+                "legacy_params": " locked=0 ratio=0.307263 pos=547 size2=413",
+                "type": "hsplitter"
+              }
+            ],
+            "legacy_params": " locked=0 ratio=0.000000 pos=0 size2=0",
+            "type": "vsplitter"
+          },
+          {
+            "children": [
+              {
+                "type": "pltbrowser"
+              },
+              {
+                "children": [
+                  {
+                    "type": "medialibviewer"
+                  },
+                  {
+                    "legacy_params": " hideheaders=0 width=963",
+                    "type": "tabbed_playlist"
+                  }
+                ],
+                "legacy_params": " locked=0 ratio=0.331263 pos=0 size2=0",
+                "type": "vsplitter"
+              }
+            ],
+            "legacy_params": " locked=0 ratio=0.100586 pos=0 size2=0",
+            "type": "hsplitter"
+          },
+          {
+            "children": [
+              {
+                "type": "placeholder"
+              },
+              {
+                "children": [
+                  {
+                    "type": "placeholder"
+                  },
+                  {
+                    "type": "placeholder"
+                  },
+                  {
+                    "type": "placeholder"
+                  }
+                ],
+                "legacy_params": " expand=\"1 1 1\" fill=\"1 1 1\" homogeneous=1",
+                "type": "vbox"
+              }
+            ],
+            "legacy_params": " locked=0 ratio=0.492589 pos=0 size2=0",
+            "type": "hsplitter"
+          }
+        ],
+        "settings": {
+          "active": "0",
+          "num_tabs": "3",
+          "tab000": "Splitter (top and bottom)",
+          "tab001": "Splitter (left and right)",
+          "tab002": "Splitter (left and right)"
+        },
+        "type": "tabs"
+      },
+      {
+        "children": [
+          {
+            "settings": {
+              "mode": "playing"
+            },
+            "type": "coverart"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "legacy_params": " layout=\"stop|0|media-playback-stop,play|0|media-playback-start,toggle_pause|0|media-playback-pause,prev|0|media-skip-backward,next|0|media-skip-forward,order_cycle|0|media-playlist-shuffle\"",
+                        "type": "customizable_toolbar"
+                      },
+                      {
+                        "children": [
+                          {
+                            "type": "toggle_state_display"
+                          },
+                          {
+                            "type": "spectrogram"
+                          }
+                        ],
+                        "legacy_params": " locked=0 ratio=0.000000 pos=0 size2=0",
+                        "type": "vsplitter"
+                      }
+                    ],
+                    "legacy_params": " locked=0 ratio=0.012766 pos=0 size2=0",
+                    "type": "vsplitter"
+                  },
+                  {
+                    "settings": {
+                      "scale": "db"
+                    },
+                    "type": "volumebar"
+                  }
+                ],
+                "legacy_params": " locked=0 ratio=0.895349 pos=0 size2=20",
+                "type": "vsplitter"
+              },
+              {
+                "children": [
+                  {
+                    "type": "waveform_seekbar"
+                  },
+                  {
+                    "type": "vu_meter"
+                  }
+                ],
+                "legacy_params": " locked=2 ratio=0.944351 pos=0 size2=30",
+                "type": "hsplitter"
+              }
+            ],
+            "legacy_params": " locked=0 ratio=0.122502 pos=235 size2=0",
+            "type": "hsplitter"
+          }
+        ],
+        "legacy_params": " locked=1 ratio=0.237963 pos=257 size2=0",
+        "type": "hsplitter"
+      }
+    ],
+    "legacy_params": " locked=2 ratio=0.856751 pos=0 size2=258",
+    "type": "vsplitter"
+  },
+  "magic": "ddblayout",
+  "version": "1.9.0"
+}
