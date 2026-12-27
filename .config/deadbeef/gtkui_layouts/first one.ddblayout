@@ -1,0 +1,71 @@
+{
+  "layout_gtkui": {
+    "children": [
+      {
+        "children": [
+          {
+            "type": "placeholder"
+          },
+          {
+            "children": [
+              {
+                "settings": {
+                  "mode": "selected"
+                },
+                "type": "coverart"
+              },
+              {
+                "children": [
+                  {
+                    "settings": {
+                      "section": "metadata",
+                      "showheaders": "0"
+                    },
+                    "type": "selproperties"
+                  },
+                  {
+                    "type": "logviewer"
+                  }
+                ],
+                "legacy_params": " locked=0 ratio=0.731250 pos=534 size2=0",
+                "type": "hsplitter"
+              }
+            ],
+            "legacy_params": " locked=1 ratio=0.129929 pos=201 size2=0",
+            "type": "hsplitter"
+          }
+        ],
+        "legacy_params": " locked=2 ratio=0.844749 pos=0 size2=201",
+        "type": "vsplitter"
+      },
+      {
+        "children": [
+          {
+            "type": "playtb"
+          },
+          {
+            "children": [
+              {
+                "type": "seekbar"
+              },
+              {
+                "settings": {
+                  "scale": "db"
+                },
+                "type": "volumebar"
+              }
+            ],
+            "legacy_params": " locked=0 ratio=0.876882 pos=0 size2=0",
+            "type": "hsplitter"
+          }
+        ],
+        "legacy_params": " locked=0 ratio=0.067451 pos=0 size2=0",
+        "type": "hsplitter"
+      }
+    ],
+    "legacy_params": " locked=0 ratio=0.995516 pos=0 size2=0",
+    "type": "vsplitter"
+  },
+  "magic": "ddblayout",
+  "version": "1.9.0"
+}
