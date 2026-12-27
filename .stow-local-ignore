@@ -1,7 +1,7 @@
 # Comments and blank lines are allowed.
 
 \scripts
-
+\.ssh
 \.git
 \.gitignore
 \.gitmodules

@@ -10,14 +10,12 @@ if [ -f /etc/bashrc ]; then
 	. /etc/bashrc
 fi
 
-
 # Enable bash programmable completion features in interactive shells
 if [ -f /usr/share/bash-completion/bash_completion ]; then
 	. /usr/share/bash-completion/bash_completion
 elif [ -f /etc/bash_completion ]; then
 	. /etc/bash_completion
 fi
-
 
 #######################################################
 # EXPORTS
@@ -165,8 +163,6 @@ alias logs="sudo find /var/log -type f -exec file {} \; | grep 'text' | cut -d' 
 alias sha1='openssl sha1'
 
 alias clickpaste='sleep 3; xdotool type "$(xclip -o -selection clipboard)"'
-
-
 
 # alias to cleanup unused docker containers, images, networks, and volumes
 
